@@ -1,0 +1,59 @@
+{
+  "asec": {
+    "source_rows": 206639,
+    "distinct_units": 206639,
+    "profiles": 106,
+    "features": [
+      "asec_income",
+      "asec_unemployment",
+      "asec_poverty",
+      "asec_bachelors"
+    ]
+  },
+  "scf": {
+    "source_rows": 22085,
+    "distinct_units": 4417,
+    "profiles": 45,
+    "features": [
+      "scf_debt",
+      "scf_saving",
+      "scf_asset",
+      "scf_ccbal"
+    ]
+  },
+  "atus": {
+    "source_rows": 12248,
+    "distinct_units": 12248,
+    "profiles": 70,
+    "features": [
+      "atus_work",
+      "atus_sleep",
+      "atus_work_travel",
+      "atus_leisure",
+      "atus_social"
+    ]
+  },
+  "ce": {
+    "profiles": 8,
+    "features": [
+      "ce_housing",
+      "ce_entertainment",
+      "ce_transportation",
+      "ce_food"
+    ]
+  },
+  "fss": {
+    "profiles": 5,
+    "features": [
+      "fss_insecure_pct",
+      "fss_very_low_pct"
+    ]
+  },
+  "sha256": {
+    "asec.zip": "09ee3585f3cca8e93a3e3109fe5d0511785c0374977f3938c87c9b5715d377fd",
+    "atus.gz": "ce88c3e882ca02635109b8afc3faac1a02c3e1d92e2694632e0a80d20157a2e3",
+    "scf.zip": "60e283695b1f7d8ef005df1a6bf6886cfacf1fc8520d00b77340fcfee95dcd4b",
+    "published_2007.csv": "5674dc144f3e9cf0bbe864414a535e2668b33f8d052e10692518cb1a01d81171",
+    "features.csv": "dd4f67743203aaf993b5f7ffc5a703130031474e00130fc64ec79f4d3fb801c7"
+  }
+}

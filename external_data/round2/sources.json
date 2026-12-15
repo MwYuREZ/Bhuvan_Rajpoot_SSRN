@@ -1,0 +1,47 @@
+{
+  "acs08.zip": {
+    "url": "https://www2.census.gov/programs-surveys/acs/data/pums/2008/1-Year/csv_pus.zip",
+    "sha256": "8039395993d627baf2771a863e61b884e71e2a03b429dcef566f7cfe257186ec",
+    "bytes": 560404244
+  },
+  "gss06.zip": {
+    "url": "https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/2006_stata.zip",
+    "sha256": "8eb3f87a40b29d3d8d25298c28b8e70f70b1c7f2e76cc08d36aa8c812b98fb41",
+    "bytes": 1812091
+  },
+  "gss08.zip": {
+    "url": "https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/2008_stata.zip",
+    "sha256": "848faa2a63bebb4f2e4230ea1547a5acc3309b8bf01e271c3751a353772450b1",
+    "bytes": 856091
+  },
+  "gss04.zip": {
+    "url": "https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/2004_stata.zip",
+    "sha256": "bd3661018f8782af0a6ed49a81f5ea1d67133fc98ab4abc17d2dbf514c1d7fe0",
+    "bytes": 1161694
+  },
+  "gss02.zip": {
+    "url": "https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/2002_stata.zip",
+    "sha256": "f8cd65c5e39036470e242231642b6829ebec8694d1bd2263701e07d8dd079d91",
+    "bytes": 1143746
+  },
+  "gss00.zip": {
+    "url": "https://gss.norc.org/content/dam/gss/get-the-data/documents/stata/2000_stata.zip",
+    "sha256": "68113e5c7c037217225aaea4696ee201dab2a40799e31f1df44123c6a38c12f6",
+    "bytes": 1193189
+  },
+  "acs_h08.zip": {
+    "url": "https://www2.census.gov/programs-surveys/acs/data/pums/2008/1-Year/csv_hus.zip",
+    "sha256": "874269a568bb85adfec08943a44f1f8bc3661e21877c37967a50b9ea63c4254f",
+    "bytes": 232047137
+  },
+  "nhds07.txt": {
+    "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NHDS/nhds07/NHDS07_PUF.txt",
+    "sha256": "45965355825a0d2e9bf40b2fccf59521ba700218407859ebab2a0dff36d3323a",
+    "bytes": 32908320
+  },
+  "nhts01.zip": {
+    "url": "https://nhts.ornl.gov/2001/download/Ascii.zip",
+    "sha256": "443d1e6042214a1dcd6ff790cc61e8f9d17386f12c95e40b8a3b8561b678e908",
+    "bytes": 63933715
+  }
+}

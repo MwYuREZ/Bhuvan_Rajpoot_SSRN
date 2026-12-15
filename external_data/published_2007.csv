@@ -1,0 +1,13 @@
+survey,group,housing,entertainment,transportation,food,insecure_pct,very_low_pct
+ce,under25,9598,1448,5708,4141,,
+ce,25-34,17329,2462,9065,6000,,
+ce,35-44,20952,3551,10558,7393,,
+ce,45-54,19195,3163,9943,7181,,
+ce,55-64,17223,2730,9608,6241,,
+ce,65-74,13547,2636,7669,5226,,
+ce,75plus,11173,1255,3784,3738,,
+fss,Caucasian,,,,,8.4,3.0
+fss,AfricanAmerican,,,,,22.0,7.0
+fss,Hispanic,,,,,22.3,6.7
+fss,Other,,,,,9.9,3.2
+fss,All,,,,,12.2,4.0
