@@ -1,0 +1,9 @@
+cache/
+__pycache__/
+*.log
+*.pkl
+*.npy
+*.npz
+*.csv.gz
+*.joblib
+catboost_info/

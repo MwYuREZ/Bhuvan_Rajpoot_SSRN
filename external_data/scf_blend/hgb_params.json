@@ -1,0 +1,37 @@
+{
+  "1": {
+    "learning_rate": 0.05,
+    "max_iter": 132,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 20,
+    "l2_regularization": 0.0
+  },
+  "2": {
+    "learning_rate": 0.08,
+    "max_iter": 116,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 40,
+    "l2_regularization": 5.0
+  },
+  "3": {
+    "learning_rate": 0.03,
+    "max_iter": 223,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 40,
+    "l2_regularization": 1.0
+  },
+  "4": {
+    "learning_rate": 0.05,
+    "max_iter": 129,
+    "max_leaf_nodes": 63,
+    "min_samples_leaf": 20,
+    "l2_regularization": 1.0
+  },
+  "5": {
+    "learning_rate": 0.03,
+    "max_iter": 297,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 40,
+    "l2_regularization": 1.0
+  }
+}
